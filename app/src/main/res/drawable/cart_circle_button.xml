@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- The Circle Background -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="@color/colorGold" />
+            <size android:width="48dp" android:height="48dp"/>
+        </shape>
+    </item>
+
+    <!-- The Icon -->
+    <item
+        android:drawable="@drawable/shopping_cart_24px"
+        android:top="7dp"
+        android:bottom="7dp"
+        android:left="7dp"
+        android:right="7dp" />
+</layer-list>

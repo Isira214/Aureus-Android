@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- Brand Core -->
+    <color name="colorGold">#D4AF37</color>
+    <color name="colorGoldDim">#80D4AF37</color>
+    <color name="colorGoldLight">#F0D875</color>
+    <color name="colorError">#D60409</color>
+    <color name="colorErrorDim">#40D60409</color>
+
+    <!-- Backgrounds -->
+    <color name="colorBackground">#FFFBF1</color>
+    <color name="colorBackgroundVariant">#F5EFE0</color>
+    <color name="colorSearchBar">#EDE8D8</color>
+
+    <!-- Surface / Cards -->
+    <color name="colorSurface">#F0EAD6</color>
+    <color name="colorSurfaceVariant">#E8E1CE</color>
+
+    <!-- Glass Specific -->
+    <color name="colorGlassSurface">#33FFFFFF</color>
+    <color name="colorGlassStroke">#90D4AF37</color>
+    <color name="colorGlassOverlay">#1AD4AF37</color>
+
+    <!-- Text -->
+    <color name="colorOnBackground">#0A0A0A</color>
+    <color name="colorOnBackgroundSecondary">#3D3228</color>
+    <color name="colorOnBackgroundHint">#8A7E70</color>
+    <color name="colorOnSurface">#1A1209</color>
+    <color name="colorOnPrimary">#FFFFFF</color>
+    <color name="colorOnPrimaryDark">#0A0A0A</color>
+
+    <!-- Bottom Nav / Icon Tint -->
+    <color name="colorNavActive">#D4AF37</color>
+    <color name="colorNavInactive">#8A7E70</color>
+
+    <!-- Rating Bar -->
+    <color name="colorRatingStar">#D4AF37</color>
+    <color name="colorRatingEmpty">#C0B49A</color>
+
+    <!-- Dot Indicator -->
+    <color name="colorDotSelected">#D4AF37</color>
+    <color name="colorDotUnselected">#80D4AF37</color>
+
+    <!-- Divider -->
+    <color name="colorDivider">#1AD4AF37</color>
+
+    <!-- Status / Tags -->
+    <color name="colorTagBackground">#1AD4AF37</color>
+    <color name="colorTagText">#A07D10</color>
+
+    <!-- Shimmer / Skeleton -->
+    <color name="colorShimmerBase">#E8E1CE</color>
+    <color name="colorShimmerHighlight">#FFFBF1</color>
+
+</resources>

@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginStart="16dp"
+    android:layout_marginEnd="16dp"
+    android:layout_marginTop="6dp"
+    android:layout_marginBottom="6dp"
+    app:cardBackgroundColor="@color/colorSurface"
+    app:cardCornerRadius="16dp"
+    app:cardElevation="0dp"
+    app:strokeColor="@color/colorGlassStroke"
+    app:strokeWidth="1dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="12dp"
+        android:gravity="center_vertical">
+
+        <com.google.android.material.card.MaterialCardView
+            android:layout_width="80dp"
+            android:layout_height="80dp"
+            app:cardCornerRadius="12dp"
+            app:cardElevation="0dp"
+            app:strokeColor="@color/colorGlassStroke"
+            app:strokeWidth="1dp">
+
+            <ImageView
+                android:id="@+id/item_cart_image"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:scaleType="centerCrop"/>
+
+        </com.google.android.material.card.MaterialCardView>
+
+        <LinearLayout
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:orientation="vertical"
+            android:layout_marginStart="12dp">
+
+            <TextView
+                android:id="@+id/item_cart_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Product Name"
+                android:textColor="@color/colorOnBackground"
+                android:textStyle="bold"
+                android:textSize="14sp"
+                android:ellipsize="end"
+                android:maxLines="2"/>
+
+            <TextView
+                android:id="@+id/item_cart_category"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Category"
+                android:textColor="@color/colorOnBackgroundHint"
+                android:textSize="12sp"
+                android:layout_marginTop="2dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginTop="8dp">
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/cart_qty_remove"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:background="@drawable/remove_circle_button"
+                    android:contentDescription="Remove quantity"
+                    android:scaleType="centerInside"/>
+
+                <TextView
+                    android:id="@+id/item_cart_qty"
+                    android:layout_width="32dp"
+                    android:layout_height="wrap_content"
+                    android:text="1"
+                    android:textSize="15sp"
+                    android:textAlignment="center"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorOnBackground"
+                    android:layout_marginStart="4dp"
+                    android:layout_marginEnd="4dp"/>
+
+                <androidx.appcompat.widget.AppCompatButton
+                    android:id="@+id/cart_qty_add"
+                    android:layout_width="28dp"
+                    android:layout_height="28dp"
+                    android:background="@drawable/add_circle_button"
+                    android:contentDescription="Add quantity"
+                    android:scaleType="centerInside"/>
+
+                <TextView
+                    android:id="@+id/item_cart_price"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="LKR 1000.00"
+                    android:textSize="14sp"
+                    android:textStyle="bold"
+                    android:textColor="@color/colorGold"
+                    android:textAlignment="textEnd"
+                    android:layout_marginStart="10dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+        <ImageView
+            android:id="@+id/item_cart_delete"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:src="@drawable/x_circle_24px"
+            android:layout_gravity="top"
+            android:layout_marginStart="6dp"
+            app:tint="@color/colorOnBackgroundHint"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"
+            android:padding="2dp"/>
+
+    </LinearLayout>
+
+</com.google.android.material.card.MaterialCardView>

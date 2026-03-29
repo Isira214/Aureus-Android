@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_signin"
+    tools:context=".activity.SignUpActivity">
+
+    <TextView
+        android:id="@+id/sign_up_skip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="24dp"
+        android:text="Skip"
+        android:textColor="@color/colorOnBackground"
+        android:textSize="15sp"
+        android:padding="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:focusable="true"/>
+
+        <LinearLayout
+            android:layout_below="@id/sign_up_skip"
+            android:fillViewport="true"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center_vertical"
+            android:paddingStart="28dp"
+            android:paddingEnd="28dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="32dp">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/glass_bg"
+                android:padding="28dp">
+
+<!--                <com.google.android.material.imageview.ShapeableImageView-->
+<!--                    android:id="@+id/sign_un_prop"-->
+<!--                    android:layout_width="90dp"-->
+<!--                    android:layout_height="90dp"-->
+<!--                    android:layout_gravity="center"-->
+<!--                    android:src="@drawable/uplogo"-->
+<!--                    app:shapeAppearanceOverlay="@style/CircleImage"-->
+<!--                    app:strokeColor="@color/colorGold"-->
+<!--                    app:strokeWidth="2dp"/>-->
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="1dp"
+                    android:text="AUREUS"
+                    android:textColor="@color/colorGold"
+                    android:textSize="28sp"
+                    android:textStyle="bold"
+                    android:fontFamily="serif"
+                    android:letterSpacing="0.12"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="1dp"
+                    android:layout_marginBottom="4dp"
+                    android:text="@string/Register_title"
+                    android:textColor="@color/colorOnBackgroundSecondary"
+                    android:textSize="16sp"/>
+
+                <EditText
+                    android:id="@+id/sign_up_name"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="14dp"
+                    android:inputType="text"
+                    android:textSize="14sp"
+                    android:hint="Full Name"
+                    android:textColor="@color/colorOnBackground"
+                    android:drawableStart="@drawable/account_circle_24px"
+                    android:drawableTint="@color/colorOnBackgroundHint"
+                    android:drawablePadding="10dp"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:background="@drawable/custom_input_field"/>
+
+                <EditText
+                    android:id="@+id/sign_up_email"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="14dp"
+                    android:inputType="textEmailAddress"
+                    android:textSize="14sp"
+                    android:hint="Email"
+                    android:textColor="@color/colorOnBackground"
+                    android:drawableStart="@drawable/mail_24px"
+                    android:drawableTint="@color/colorOnBackgroundHint"
+                    android:drawablePadding="10dp"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:background="@drawable/custom_input_field"/>
+
+                <EditText
+                    android:id="@+id/sign_up_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="14dp"
+                    android:inputType="textPassword"
+                    android:textSize="14sp"
+                    android:hint="Password"
+                    android:textColor="@color/colorOnBackground"
+                    android:drawableStart="@drawable/password_2_24px"
+                    android:drawableTint="@color/colorOnBackgroundHint"
+                    android:drawablePadding="10dp"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:background="@drawable/custom_input_field"/>
+
+                <EditText
+                    android:id="@+id/sign_up_confirm_password"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="14dp"
+                    android:inputType="textPassword"
+                    android:textSize="14sp"
+                    android:hint="Confirm Password"
+                    android:textColor="@color/colorOnBackground"
+                    android:drawableStart="@drawable/password_24px"
+                    android:drawableTint="@color/colorOnBackgroundHint"
+                    android:drawablePadding="10dp"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:background="@drawable/custom_input_field"/>
+
+                <EditText
+                    android:id="@+id/sign_up_mobile"
+                    android:layout_width="match_parent"
+                    android:layout_height="50dp"
+                    android:layout_marginBottom="20dp"
+                    android:inputType="phone"
+                    android:textSize="14sp"
+                    android:hint="+94 77 123 4567"
+                    android:textColor="@color/colorOnBackground"
+                    android:drawableStart="@drawable/call_24px"
+                    android:drawableTint="@color/colorOnBackgroundHint"
+                    android:drawablePadding="10dp"
+                    android:paddingStart="14dp"
+                    android:paddingEnd="14dp"
+                    android:background="@drawable/custom_input_field"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sign_up"
+                    android:layout_width="match_parent"
+                    android:layout_height="52dp"
+                    android:text="@string/text_register"
+                    android:textColor="@color/colorOnPrimaryDark"
+                    android:textStyle="bold"
+                    android:textSize="18sp"
+                    android:letterSpacing="0.05"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:backgroundTint="@color/colorGold"
+                    app:cornerRadius="14dp"/>
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/sign_up_in"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_gravity="center"
+                    android:layout_marginTop="8dp"
+                    android:text="Already have an account? Sign In"
+                    android:textColor="@color/colorOnBackgroundSecondary"
+                    android:textSize="13sp"
+                    android:insetTop="0dp"
+                    android:insetBottom="0dp"
+                    android:backgroundTint="@android:color/transparent"
+                    app:rippleColor="@color/colorGoldDim"
+                    app:strokeWidth="0dp"
+                    app:elevation="0dp"
+                    app:cornerRadius="8dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+</RelativeLayout>

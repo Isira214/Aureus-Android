@@ -1,0 +1,33 @@
+<resources>
+    <string name="app_name">Aureus</string>
+    <string name="app_version">V 1.0.0</string>
+    <string name="app_copy">Powerd By: SomethingElse</string>
+    <string name="side_nav_home_title">Home</string>
+    <string name="side_nav_shop_title">Shop</string>
+    <string name="side_nav_face_analyzer_title">Face Analyzer</string>
+    <string name="side_nav_book_title">Apoinment</string>
+    <string name="side_nav_profile_title">Profile</string>
+    <string name="side_nav_messages_title">Messages</string>
+    <string name="side_nav_setting_title">Setting</string>
+    <string name="side_nav_login_title">Login</string>
+    <string name="side_nav_logout_title">Logout</string>
+    <string name="bottom_nav_home">Home</string>
+    <string name="bottom_nav_shop">Shop</string>
+    <string name="bottom_nav_scan">Scan</string>
+    <string name="bottom_nav_profile">Profile</string>
+    <string name="bottom_nav_book_apoinment">Book Apoinment</string>
+    <string name="search_here">Search here</string>
+    <string name="drawer_open">Open</string>
+    <string name="drawer_close">Close</string>
+
+    <string name="hello_blank_fragment">Hello blank fragment</string>
+    <string name="wishlist">Wishlist</string>
+    <string name="cart">Cart</string>
+    <string name="login_title">Login</string>
+    <string name="forgot_password">Forget Password?</string>
+    <string name="text_login">Login</string>
+    <string name="text_register">Register</string>
+    <string name="Register_title">Register</string>
+    <string name="order">Order\n</string>
+    <string name="side_nav_category_title">Category</string>
+</resources>

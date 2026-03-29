@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "348228299653",
+    "project_id": "aureus-d8941",
+    "storage_bucket": "aureus-d8941.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:348228299653:android:24bf37e3abfc2e1779b2ec",
+        "android_client_info": {
+          "package_name": "lk.somethingelse.aureus"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCUPcNhQzrlg4Oy7xYsTyrMnXQgKs3tFEc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

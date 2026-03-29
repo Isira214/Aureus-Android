@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="CustomBottomNavTheme" parent="">
+        <item name="colorSurface">#FFFFFF</item>
+
+        <item name="colorSecondaryContainer">#D5E8D4</item>
+
+        <item name="colorOnSecondaryContainer">#1B5E20</item>
+
+        <item name="colorOnSurfaceVariant">#757575</item>
+    </style>
+</resources>

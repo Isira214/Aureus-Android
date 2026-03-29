@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/bg_signin"
+    tools:context=".activity.SignInActivity">
+
+    <TextView
+        android:id="@+id/sign_in_skip"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentTop="true"
+        android:layout_alignParentEnd="true"
+        android:layout_marginTop="20dp"
+        android:layout_marginEnd="24dp"
+        android:text="Skip"
+        android:textColor="@color/colorOnBackground"
+        android:textSize="15sp"
+        android:padding="8dp"
+        android:background="?attr/selectableItemBackgroundBorderless"
+        android:clickable="true"
+        android:focusable="true"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_centerInParent="true"
+        android:layout_marginStart="28dp"
+        android:layout_marginEnd="28dp"
+        android:orientation="vertical"
+        android:background="@drawable/glass_bg"
+        android:padding="28dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:text="AUREUS"
+            android:textColor="@color/colorGold"
+            android:textSize="34sp"
+            android:textStyle="bold"
+            android:fontFamily="serif"
+            android:letterSpacing="0.12"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="4dp"
+            android:layout_marginBottom="28dp"
+            android:text="@string/login_title"
+            android:textColor="@color/colorOnBackgroundSecondary"
+            android:textSize="16sp"/>
+
+        <EditText
+            android:id="@+id/sign_in_email"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:layout_marginBottom="14dp"
+            android:inputType="textEmailAddress"
+            android:textSize="14sp"
+            android:hint="Email"
+            android:textColor="@color/colorOnBackground"
+            android:drawableStart="@drawable/mail_24px"
+            android:drawableTint="@color/colorOnBackgroundHint"
+            android:drawablePadding="10dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:background="@drawable/custom_input_field"/>
+
+        <EditText
+            android:id="@+id/sign_in_password"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:inputType="textPassword"
+            android:textSize="14sp"
+            android:hint="Password"
+            android:textColor="@color/colorOnBackground"
+            android:drawableStart="@drawable/password_24px"
+            android:drawableTint="@color/colorOnBackgroundHint"
+            android:drawablePadding="10dp"
+            android:paddingStart="14dp"
+            android:paddingEnd="14dp"
+            android:background="@drawable/custom_input_field"/>
+
+        <TextView
+            android:id="@+id/sign_in_forgot_password"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="end"
+            android:layout_marginTop="8dp"
+            android:layout_marginBottom="20dp"
+            android:text="@string/forgot_password"
+            android:textSize="12sp"
+            android:textColor="@color/colorGoldDim"
+            android:background="?attr/selectableItemBackgroundBorderless"
+            android:clickable="true"
+            android:focusable="true"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sign_in"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:text="@string/text_login"
+            android:textColor="@color/colorOnPrimaryDark"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:letterSpacing="0.05"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:backgroundTint="@color/colorGold"
+            app:cornerRadius="14dp"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/sign_in_up"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:layout_marginTop="8dp"
+            android:text="Don't have an account? Register"
+            android:textColor="@color/colorOnBackgroundSecondary"
+            android:textSize="13sp"
+            android:insetTop="0dp"
+            android:insetBottom="0dp"
+            android:backgroundTint="@android:color/transparent"
+            app:rippleColor="@color/colorGoldDim"
+            app:strokeWidth="0dp"
+            app:elevation="0dp"
+            app:cornerRadius="8dp"/>
+
+    </LinearLayout>
+
+</RelativeLayout>

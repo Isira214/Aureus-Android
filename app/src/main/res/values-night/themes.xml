@@ -1,0 +1,95 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- ═══════════════════════════════════════════════
+         AUREUS BEAUTY LOUNGE — NIGHT THEME
+         Base: Theme.Material3.Dark.NoActionBar
+    ═══════════════════════════════════════════════ -->
+    <style name="Theme.Aureus" parent="Theme.Material3.Dark.NoActionBar">
+
+        <!-- ── Primary (Gold) ── -->
+        <item name="colorPrimary">@color/colorGold</item>
+        <item name="colorOnPrimary">@color/colorOnPrimaryDark</item>
+        <item name="colorPrimaryContainer">@color/colorGoldDim</item>
+        <item name="colorOnPrimaryContainer">@color/colorOnPrimaryDark</item>
+
+        <!-- ── Secondary (Muted gold) ── -->
+        <item name="colorSecondary">@color/colorGoldDim</item>
+        <item name="colorOnSecondary">@color/colorOnPrimaryDark</item>
+        <item name="colorSecondaryContainer">@color/colorTagBackground</item>
+        <item name="colorOnSecondaryContainer">@color/colorTagText</item>
+
+        <!-- ── Tertiary (Surface tones) ── -->
+        <item name="colorTertiary">@color/colorSurfaceVariant</item>
+        <item name="colorOnTertiary">@color/colorOnBackgroundSecondary</item>
+        <item name="colorTertiaryContainer">@color/colorSurface</item>
+        <item name="colorOnTertiaryContainer">@color/colorOnBackground</item>
+
+        <!-- ── Error ── -->
+        <item name="colorError">@color/colorError</item>
+        <item name="colorOnError">@color/colorOnPrimary</item>
+        <item name="colorErrorContainer">@color/colorErrorDim</item>
+        <item name="colorOnErrorContainer">@color/colorError</item>
+
+        <!-- ── Background ── -->
+        <item name="android:colorBackground">@color/colorBackground</item>
+        <item name="colorOnBackground">@color/colorOnBackground</item>
+
+        <!-- ── Surface ── -->
+        <item name="colorSurface">@color/colorSurface</item>
+        <item name="colorOnSurface">@color/colorOnSurface</item>
+        <item name="colorSurfaceVariant">@color/colorSurfaceVariant</item>
+        <item name="colorOnSurfaceVariant">@color/colorOnBackgroundSecondary</item>
+
+        <!-- ── Outline ── -->
+        <item name="colorOutline">@color/colorGlassStroke</item>
+        <item name="colorOutlineVariant">@color/colorDivider</item>
+
+        <!-- ── Inverse ── -->
+        <item name="colorSurfaceInverse">@color/colorOnBackground</item>
+        <item name="colorOnSurfaceInverse">@color/colorBackground</item>
+        <item name="colorPrimaryInverse">@color/colorGoldDim</item>
+
+        <!-- ── Surface containers (search, cards, nav) ── -->
+        <item name="colorSurfaceDim">@color/colorBackground</item>
+        <item name="colorSurfaceBright">@color/colorSurfaceVariant</item>
+        <item name="colorSurfaceContainerLowest">@color/colorBackground</item>
+        <item name="colorSurfaceContainerLow">@color/colorBackgroundVariant</item>
+        <item name="colorSurfaceContainer">@color/colorSurface</item>
+        <item name="colorSurfaceContainerHigh">@color/colorSurfaceVariant</item>
+        <item name="colorSurfaceContainerHighest">@color/colorSearchBar</item>
+
+        <!-- ── Fixed (keeping unused fixed slots neutral) ── -->
+        <item name="colorPrimaryFixed">@color/colorGold</item>
+        <item name="colorOnPrimaryFixed">@color/colorOnPrimaryDark</item>
+        <item name="colorPrimaryFixedDim">@color/colorGoldDim</item>
+        <item name="colorOnPrimaryFixedVariant">@color/colorOnPrimaryDark</item>
+        <item name="colorSecondaryFixed">@color/colorGoldDim</item>
+        <item name="colorOnSecondaryFixed">@color/colorOnPrimaryDark</item>
+        <item name="colorSecondaryFixedDim">@color/colorGoldDim</item>
+        <item name="colorOnSecondaryFixedVariant">@color/colorOnPrimaryDark</item>
+        <item name="colorTertiaryFixed">@color/colorSurface</item>
+        <item name="colorOnTertiaryFixed">@color/colorOnBackground</item>
+        <item name="colorTertiaryFixedDim">@color/colorSurfaceVariant</item>
+        <item name="colorOnTertiaryFixedVariant">@color/colorOnBackgroundSecondary</item>
+
+        <!-- ── Window ── -->
+        <item name="android:windowBackground">@color/colorBackground</item>
+        <item name="android:statusBarColor">@color/colorBackground</item>
+        <item name="android:navigationBarColor">@color/colorBackground</item>
+        <item name="android:windowLightStatusBar">false</item>
+
+    </style>
+
+    <!-- Full screen variant (splash) -->
+    <style name="Theme.Aureus.Full" parent="Theme.Aureus">
+        <item name="android:windowFullscreen">true</item>
+    </style>
+
+    <!-- Circle image shape -->
+    <style name="CircleImage">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+
+</resources>
